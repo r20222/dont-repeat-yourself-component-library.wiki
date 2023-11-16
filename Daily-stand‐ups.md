@@ -62,3 +62,18 @@ Wat heb ik gedaan?
 Wat ga ik doen?
 Waar heb ik hulp bij nodig?
 
+## 16-11
+### Cathelijne
+
+
+Wat heb ik gedaan?
+
+Een opzet gemaakt van de carrousel
+
+Wat ga ik doen?
+
+Veder met de opzet en dlo indicatoren schrijven.
+
+Waar heb ik hulp bij nodig?
+
+IDe css van de carrousel.
