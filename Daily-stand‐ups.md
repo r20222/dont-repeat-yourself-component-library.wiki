@@ -76,4 +76,20 @@ Veder met de opzet en dlo indicatoren schrijven.
 
 Waar heb ik hulp bij nodig?
 
-IDe css van de carrousel.
+De css van de carrousel.
+
+## 17-11
+### Cathelijne
+
+
+Wat heb ik gedaan?
+
+Carrousel responsive gemaakt en dlo checkpoints geschreven
+
+Wat ga ik doen?
+
+Checkpoints en PE en performance bij de carrousel erbij doen door middel van wepb.
+
+Waar heb ik hulp bij nodig?
+
+Op het moment nergens.
