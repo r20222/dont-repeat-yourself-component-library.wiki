@@ -93,3 +93,76 @@ Checkpoints en PE en performance bij de carrousel erbij doen door middel van wep
 Waar heb ik hulp bij nodig?
 
 Op het moment nergens.
+
+## 20-11:
+
+### Cathelijne: 
+
+Wat heb ik gedaan?
+
+Ik  heb de carrousel PE en performance geregeld.
+
+Wat ga ik doen?
+
+Ik ga mijn component accessible maken.
+
+Waar heb ik hulp bij nodig?
+
+Misschien heb ik hulp nodig met wat css dingetjes.
+
+### Roellie:
+
+Wat heb ik gedaan?
+
+Ik heb PE versie van mijn componeten gemaakt.
+
+Wat ga ik doen?
+
+Ik ga layout verbetering van mijn componeten maken en met hychart beginnen.
+
+Waar heb ik hulp bij nodig?
+
+Highchart is onbekent en kan problemen opleveren.
+
+### Tessa:
+
+Wat heb ik gedaan?
+
+Ik heb een grafiek opgebouwd. 
+
+Wat ga ik doen?
+
+Ik ga onderzoeken of ik SVG kan gebruiken. 
+
+Waar heb ik hulp bij nodig?
+
+Misschien met de SGV.
+
+### Michelle:
+
+Wat heb ik gedaan?
+
+Ik heb opnieuw geschetst, en onderzocht hoe ik pad's aan kan maken en die door kan laten linken. SVG gaat niet werken want dat kan niet dynamisch.
+
+Wat ga ik doen?
+
+Ik ga de library veder PE opbouwen.
+
+Waar heb ik hulp bij nodig?
+
+Nog niet.
+
+### Sander:
+
+Wat heb ik gedaan?
+
+Ik heb de schetsten gemaakt. 
+
+Wat ga ik doen?
+
+Ik ga aan de code zitten.
+
+Waar heb ik hulp bij nodig?
+
+Nog niet.
+
