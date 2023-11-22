@@ -166,3 +166,72 @@ Waar heb ik hulp bij nodig?
 
 Nog niet.
 
+## 22-11:
+
+### Cathelijne: 
+
+Wat heb ik gedaan?
+
+Ik heb mijn component accessible gemaakt
+
+Wat ga ik doen?
+
+Ik ga kijken naar atomic design en naar het trash removed component en de carrousel.
+
+Waar heb ik hulp bij nodig?
+
+De css van carrousel.
+
+### Roellie:
+
+Wat heb ik gedaan?
+
+Ik heb geprobeert Hygarcht te gebruiken.
+
+Wat ga ik doen?
+
+Ik ga de juiste data in Highchart gewerkt.
+
+Waar heb ik hulp bij nodig?
+
+Nee ik ben geweldig.
+
+### Tessa:
+
+Wat heb ik gedaan?
+
+Ik ben met PE voor de grafiek begonnen en gekeken naar animaties bij SVG en die dynamisch maken.
+
+Wat ga ik doen?
+
+Ik ga veder met de SVG dynamisch maken.
+
+Waar heb ik hulp bij nodig?
+
+Met de animatisch bij de SVG.
+
+### Michelle:
+
+Wat heb ik gedaan?
+
+Ik ben opnieuw gaan schetsten 
+
+Wat ga ik doen?
+
+Ik ga beginnen met de library opzetten.
+
+Waar heb ik hulp bij nodig?
+
+Nee ik ben ook geweldig.
+
+### Sander:
+
+Wat heb ik gedaan?
+
+
+Wat ga ik doen?
+
+
+
+Waar heb ik hulp bij nodig?
+
