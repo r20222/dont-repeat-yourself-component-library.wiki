@@ -4,7 +4,7 @@ We hebben uitgelegd dat we voor school een component library aan het maken zijn.
 
 Feedback
 Michelle: 
-
+Kijk naar een skip link lijst die verschijnt met focus.
 
 Roellie:
 
