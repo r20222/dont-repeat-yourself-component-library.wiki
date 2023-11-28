@@ -4,20 +4,16 @@ We hebben uitgelegd dat we voor school een component library aan het maken zijn.
 
 Feedback
 Michelle: 
-
 Kijk naar een skip link lijst die verschijnt met focus.
 
 Roellie:
 
 
 Sander:
-
 Kijk of je ervoor kan zorgen dat het erdoor heen looped zodat je het niet steeds opnieuw moet schrijven.
 
 Cathelijne:
-
 Let bij de teks components op dat ze allemaal gelijk worden in styling.
 
 Tessa:
-
 Label bij het plastic flesje moet inderdaad weg.
