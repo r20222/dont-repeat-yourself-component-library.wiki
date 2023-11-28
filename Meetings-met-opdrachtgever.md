@@ -7,7 +7,7 @@ Michelle:
 Kijk naar een skip link lijst die verschijnt met focus.
 
 Roellie:
-
+Wees niet te lang bezig met de PE versie zonder JS maar ga vooral kijken naar de verschillen in de library's.
 
 Sander:
 Kijk of je ervoor kan zorgen dat het erdoor heen looped zodat je het niet steeds opnieuw moet schrijven.
