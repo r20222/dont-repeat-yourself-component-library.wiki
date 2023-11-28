@@ -1,0 +1,19 @@
+## Stand-up 22-11
+
+We hebben uitgelegd dat we voor school een component library aan het maken zijn. Daarna zijn we een voor een over onze components gegaan en hebben we uitgelegd wat het idee is en wat feedback gekregen. 
+
+Feedback
+Michelle: 
+
+
+Roellie:
+
+
+Sander:
+Kijk of je ervoor kan zorgen dat het erdoor heen looped zodat je het niet steeds opnieuw moet schrijven.
+
+Cathelijne:
+Let bij de teks components op dat ze allemaal gelijk worden in styling.
+
+Tessa:
+Label bij het plastic flesje moet inderdaad weg.
