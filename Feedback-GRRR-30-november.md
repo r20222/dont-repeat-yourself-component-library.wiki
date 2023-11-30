@@ -11,6 +11,7 @@
 ![image](https://github.com/r20222/dont-repeat-yourself-component-library/assets/101579892/0b8d47ee-07a4-4814-b53f-2e7f4a0b7f0c)
 
 * Ziet er goed uit
+* wanneer menu inklapt, content dashboard aanpassen aan nieuwe ruimte
 
 ## Plastic removed by ocean and river systems graph - Tessa
 
