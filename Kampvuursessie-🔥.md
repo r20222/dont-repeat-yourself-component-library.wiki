@@ -31,7 +31,7 @@ Tussendoor hebben we daily scrum gedaan om elkaar op de hoogte te houden van ons
 
 ## Hoe hebben we de taken verdeeld?
 
-We hebben de taken verdeeld volgens de development lifecycle. Hier hebben we een projectboard en [Issues](https://github.com/r20222/dont-repeat-yourself-component-library/issues) voor aangemaakt. 
+We hebben de taken verdeeld volgens de development lifecycle. Hier hebben we een projectboard en [issues](https://github.com/r20222/dont-repeat-yourself-component-library/issues) voor aangemaakt. 
 
 ## Wat heb je gedaan toen een taak klaar was?
 
