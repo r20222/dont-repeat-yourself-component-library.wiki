@@ -2,10 +2,11 @@
 
 ## Hoe ging onze samenwerking?
 
+
 ### wat ging er goed?
 
-- elkaar helpen
--
+- Elkaar helpen
+- 
 
 ### wat kon er beter?
 
