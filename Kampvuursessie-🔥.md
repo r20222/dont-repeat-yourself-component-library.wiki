@@ -1,20 +1,32 @@
-# Hoe ging onze samenwerking? 
+# Presentatie samenwerking
 
-## Wat ging er goed? 
+## Hoe ging onze samenwerking?
+
+### wat ging er goed?
+
 - elkaar helpen
 -
 
-## Hebben we de doelen uit het Teamcanvas behaald?
-
-- 
--
-
-## Wat zouden we de volgende keer beter kunnen doen? 
+### wat kon er beter?
 
 - wat eerder beginnen met mergen
 -
 
-## Feedback aan teamleden (tips & tops)
+## Hoe hebben we de samenwerking georganiseerd?
+
+-
+
+## Hoe hebben we de taken verdeeld?
+
+- Vooraf besproken welke componenten er zijn, wie wat gaat doen.
+- Planningboard + [Issues](https://github.com/r20222/dont-repeat-yourself-component-library/issues) gemaakt
+
+
+## Wat heb je gedaan toen een taak klaar was?
+
+Planningboard
+
+![image](https://github.com/r20222/dont-repeat-yourself-component-library/assets/112861180/76ff62fa-cd2f-42a6-9db5-b126079a5f45)
 
 
 
