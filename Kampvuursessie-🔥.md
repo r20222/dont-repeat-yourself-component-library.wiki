@@ -5,29 +5,39 @@
 
 ### wat ging er goed?
 
-- Elkaar helpen
-- 
+- elkaar helpen
+- daily scrum ging beter dan S14
+- iedereen heeft aan eigen component gewerkt en aangegeven waar hulp bij nodig was
+- gekeken naar feedback uit S14
+- goed gebruik gemaakt van diversiteit in team (weten wie welke kracht heeft en dat inzetten waar nodig)
 
 ### wat kon er beter?
 
-- wat eerder beginnen met mergen
--
+- eerder puntjes op de i = wat eerder kunnen beginnen met mergen
+- vaker naar het projectboard kunnen kijken
+- de taken volgende keer weer volgens MoSCoW en planning poker verdelen
+- consistentie in ontwerp beter vooraf afstemmen 
+- code conventies + zorgen dat de basis goed staat en vanuit daar werken
+- onoverzichtelijk doordat iedereen vooral met eigen component bezig was
+- ons eindproduct als geheel testen
+- bij committen de bijbehorende issues koppelen
+- beter op de wiki letten
 
 ## Hoe hebben we de samenwerking georganiseerd?
 
--
+Vooraf hebben we gekeken naar welke componenten er zijn en wie welk component gaat oppakken in S16.
+
+Tussendoor hebben we daily scrum gedaan om elkaar op de hoogte te houden van ons werk. Dit heeft hulp vragen ook laagdrempelig gemaakt. 
 
 ## Hoe hebben we de taken verdeeld?
 
-- Vooraf besproken welke componenten er zijn, wie wat gaat doen.
-- Planningboard + [Issues](https://github.com/r20222/dont-repeat-yourself-component-library/issues) gemaakt
-
+We hebben de taken verdeeld volgens de development lifecycle. Hier hebben we een projectboard en [Issues](https://github.com/r20222/dont-repeat-yourself-component-library/issues) voor aangemaakt. 
 
 ## Wat heb je gedaan toen een taak klaar was?
 
-Planningboard
+In het projectboard de taken naar done verplaatst en de betreffende issues gesloten. 
 
-![image](https://github.com/r20222/dont-repeat-yourself-component-library/assets/112861180/76ff62fa-cd2f-42a6-9db5-b126079a5f45)
+
 
 
 
