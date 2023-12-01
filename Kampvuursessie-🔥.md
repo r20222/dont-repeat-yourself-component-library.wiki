@@ -37,6 +37,7 @@ We hebben de taken verdeeld volgens de development lifecycle. Hier hebben we een
 
 In het projectboard de taken naar done verplaatst en de betreffende issues gesloten. 
 
+![image](https://github.com/r20222/dont-repeat-yourself-component-library/assets/112861180/399d09bd-a889-4f81-938a-faa7edc9df4b)
 
 
 
